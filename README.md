@@ -6,8 +6,8 @@
 </picture>
 
 <a href="https://kirion.pl"><img src="https://img.shields.io/badge/kirion.pl-24292f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="kirion.pl"></a>
-<a href="https://www.instagram.com/kirion.engineering/"><img src="https://img.shields.io/badge/Instagram-24292f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="https://www.facebook.com/KIRION.Engineering/"><img src="https://img.shields.io/badge/Facebook-24292f?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+<a href="https://www.instagram.com/performenace/"><img src="https://img.shields.io/badge/Instagram-24292f?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+<a href="https://www.facebook.com/performenace"><img src="https://img.shields.io/badge/Facebook-24292f?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
 
 <a href="https://github.com/KIRION-Engineering/atelier"><img src="assets/atelier.jpg" alt="KIRION Atelier" width="49%"></a>
 <a href="https://kirion.pl/sound-meter"><img src="assets/sound-meter.jpg" alt="KIRION Sound Meter" width="49%"></a>
